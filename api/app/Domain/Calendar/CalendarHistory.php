@@ -49,7 +49,7 @@ final readonly class CalendarHistory
                 continue;
             }
         }
-        if ($effectiveAt === null || $timeline === null) {
+        if ($effectiveAt === null) {
             throw new DayResolutionException('calendar_change_backwards');
         }
         $entry = new CalendarEntry($effectiveAt, $timezone, $dayStartOffsetMinutes);
